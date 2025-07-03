@@ -1,10 +1,8 @@
-# Welcome to the CSE327_NSU wiki!
-
-# ProCollab
+# Welcome to the ProCollab wiki!
 
 ## Project Members:
 *  Md. Alif Bin Turjo (AT)
 *  Omar Sadat (OS)
-*  Quazi Sakib Ahmed (SA)
+*  Quazi Sakib Ahmed (QS)
 *  Mahfuzur Rahman (MR)
 *  Hossain Ahmed (HA)
