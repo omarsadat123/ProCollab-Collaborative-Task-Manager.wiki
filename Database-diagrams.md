@@ -1,0 +1,1 @@
+[Click here to see database diagrams](https://github.com/omarsadat123/CSE327_NSU/blob/main/resources/db-diagrams.pdf)
