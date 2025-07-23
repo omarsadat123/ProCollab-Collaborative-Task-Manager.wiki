@@ -1,3 +1,3 @@
 ## Documentation tool 1
 
-[Click to see Documentation tool 1](https://github.com/user-attachments/files/21145585/JSDoc.pdf)
+[Documentation Tool 1: JSDoc](https://github.com/omarsadat123/CSE327_NSU/blob/main/resources/JSDoc.pdf)
