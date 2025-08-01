@@ -1,0 +1,1 @@
+[Click to see meeting agenda 3](https://github.com/omarsadat123/CSE327_NSU/blob/main/resources/agenda3.pdf)
